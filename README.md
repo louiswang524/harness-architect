@@ -44,17 +44,15 @@ The skill draws from the progressive pattern library in [learn-claude-code](http
 ### Requirements
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (CLI)
-- [gstack](https://github.com/garrytan/gstack) installed at `~/.claude/skills/gstack/`
 
 ### Install the skill
 
 ```sh
-# Clone this repo into your gstack skills directory
 git clone https://github.com/louiswang524/harness-architect \
-  ~/.claude/skills/gstack/harness-architect
+  ~/.claude/skills/harness-architect
 ```
 
-That's it. Claude Code auto-discovers skills in `~/.claude/skills/gstack/`.
+That's it. Claude Code auto-discovers skills in `~/.claude/skills/`.
 
 ### Verify
 
